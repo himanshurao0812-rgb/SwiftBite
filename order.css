@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    background: #f3f3f3;
+    font-family: Arial;
+}
+
+header {
+    background: #ff4d4d;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+.order-container {
+    text-align: center;
+    padding: 30px;
+}
+
+.foods {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.food {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+.food button {
+    padding: 10px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    width: 100%;
+    border-radius: 6px;
+}
+.scroll-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px;
+}
+
+.scroll-list::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scroll-list::-webkit-scrollbar-thumb {
+    background: #ff4d4d;
+    border-radius: 10px;
+}
+
+.food {
+    min-width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px #aaa;
+}
