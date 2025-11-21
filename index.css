@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial;
-    background: #f7f7f7;
+    background-color: #ffeeee;
 }
 
 header {
@@ -10,16 +10,36 @@ header {
     display: flex;
     justify-content: space-between;
     color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 0 6px 2px rgb(224, 18, 18);
+}
+.logo .bite {
+    color: rgb(69, 189, 29);
+    font-style: italic;
+    text-shadow: 0 6px 2px rgb(224, 18, 18);
 }
 
 nav a {
-    margin-left: 20px;
+    margin-left: 30px;
     color: white;
     text-decoration: none;
     font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav a:hover {
+    text-decoration: underline;
+    color: rgb(69, 189, 29);
 }
 
-.hero {
+/* .hero {
     height: 300px;
     background: url('https://images.unsplash.com/photo-1555992336-03a23c1c9aeb') center/cover;
     display: flex;
@@ -28,7 +48,42 @@ nav a {
     font-size: 34px;
     color: white;
     font-weight: bold;
+} */
+
+
+.hero {
+
+    min-height: 60vh;             
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: rem 1rem;
+    color: #fff;
+    text-align: center;
+    background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+                      url("/delicious food/delicious-food.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
 }
+
+
+.hero img {
+    display: none;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 58px;
+    font-style:italic;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 6px 2px rgb(224, 18, 18);
+    color: #ffeeee;
+}
+
+
 
 .menu-section {
     text-align: center;
@@ -55,7 +110,7 @@ nav a {
     border-radius: 10px;
     object-fit: cover;
 }
-/* SCROLLABLE SECTIONS */
+
 .restaurant-section,
 .popular-section {
     padding: 30px;
@@ -97,4 +152,30 @@ nav a {
     height: 150px;
     border-radius: 10px;
     object-fit: cover;
+}
+
+.cart{
+    background-color: #dddbf1;
+    border: 2px solid black;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cart:hover{
+    background-color: rgb(24, 208, 208);
+}
+
+.rest-card:hover,
+.food-card:hover{
+    background-color: rgb(163, 224, 224);
+    cursor: pointer;
+    button {
+        background-color: rgb(33, 194, 216);
+        color: black;
+    }
+}   
+.food-card p{
+    display: inline;
+    margin-right: 60px; 
+    margin-left: 70px;
 }
